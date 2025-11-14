@@ -1,0 +1,16 @@
+.contact {
+  padding: 10rem 0 2rem 0;
+}
+
+form {
+  padding: 5rem 0 0 0;
+}
+
+.submitBtn {
+  background-color: #1abc9c;
+  left: 25%;
+}
+
+:focus-visible {
+  outline: transparent solid 0px;
+}

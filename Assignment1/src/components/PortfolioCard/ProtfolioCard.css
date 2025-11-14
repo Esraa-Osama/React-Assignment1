@@ -1,0 +1,19 @@
+.protfolio .row img {
+  width: 100%;
+}
+
+.protfolio .overlay {
+  position: absolute;
+  background-color: #1abc9cdf;
+  opacity: 0;
+  transition: all 0.5s;
+}
+
+.protfolio figure:hover .overlay {
+  opacity: 1;
+}
+
+.protfolio .overlay i {
+  color: white;
+  font-size: 7rem;
+}

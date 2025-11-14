@@ -1,0 +1,19 @@
+.star::before {
+  content: "";
+  width: 5rem;
+  height: 0.25rem;
+  background-color: white;
+  position: absolute;
+  top: 0.6rem;
+  right: 2.5rem;
+}
+
+.star::after {
+  content: "";
+  width: 5rem;
+  height: 0.25rem;
+  background-color: white;
+  position: absolute;
+  top: 0.6rem;
+  left: 2.5rem;
+}
